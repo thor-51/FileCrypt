@@ -1,10 +1,10 @@
-# 🔐 Secure File Vault
+# 🔐 FileCrypt: Secure File Vault
 
 A production-grade encrypted file storage and sharing platform sustaining **1,063 RPS with P99 latency of 154ms** under 500 concurrent users.
 
 Built with Node.js, Express, PostgreSQL, Redis, React, and AWS S3.
 
-![CI/CD Pipeline](https://github.com/thor-51/secure-file-vault/actions/workflows/ci-cd.yml/badge.svg)
+![CI/CD Pipeline](https://github.com/thor-51/FileCrypt/actions/workflows/ci-cd.yml/badge.svg)
 
 ---
 
@@ -88,7 +88,7 @@ Built with Node.js, Express, PostgreSQL, Redis, React, and AWS S3.
 ## Project Structure
 
 ```
-secure-file-vault/
+FileCrypt/
 ├── backend/
 │   ├── src/
 │   │   ├── config/          # DB, Redis, S3, env, swagger
